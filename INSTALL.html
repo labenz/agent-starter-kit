@@ -51,6 +51,7 @@ li:has(> input[type="checkbox"]) { list-style: none; margin-left: -1.3em; }
 </head>
 <body>
 <h1>Agent Starter Kit: install requirements and setup journey</h1>
+<blockquote><p><strong>Not released yet (as of 2026-12-29):</strong> the phone Console (<code>console/</code>), the kit's own <code>tools/</code> (including the <code>kit</code> command) and <code>deps.json</code>. Steps below that use them describe the planned version and won't work from this repo today. The docs and <code>skills/</code> here, and the separate <a href="https://github.com/labenz/deep-context-toolkit">deep-context-toolkit</a>, are available now.</p></blockquote>
 <p><strong>Status:</strong> draft v3, 2026-10-12. v1 was derived from the actual code and a reference two-Mac setup (read-only inspection). v2 applied the fixes from a synthetic-persona QA run. v3 restructures the journey around the &quot;unfolding&quot; arc (SKILL.md): privacy gate → source discovery → 30-day seed → pause → multi-day grind → build-out proposed from evidence. ⚠️ marks claims not verified on a machine.</p>
 <h2>The short version</h2>
 <p>You install your agent (Claude Code or Codex) if you don&#39;t have it, then paste <strong>one prompt</strong>. Your agent does the rest, with you in the room for the parts only you can do. Those parts are batched: <strong>one sitting of Mac approvals per install session</strong> (~10 minutes) and a handful of sign-in clicks.</p>

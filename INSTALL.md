@@ -1,5 +1,7 @@
 # Agent Starter Kit: install requirements and setup journey
 
+> **Not released yet (as of 2026-12-29):** the phone Console (`console/`), the kit's own `tools/` (including the `kit` command) and `deps.json`. Steps below that use them describe the planned version and won't work from this repo today. The docs and `skills/` here, and the separate [deep-context-toolkit](https://github.com/labenz/deep-context-toolkit), are available now.
+
 **Status:** draft v3, 2026-10-12. v1 was derived from the actual code and a reference two-Mac setup (read-only inspection). v2 applied the fixes from a synthetic-persona QA run. v3 restructures the journey around the "unfolding" arc (SKILL.md): privacy gate → source discovery → 30-day seed → pause → multi-day grind → build-out proposed from evidence. ⚠️ marks claims not verified on a machine.
 
 ## The short version

@@ -4,6 +4,8 @@ Set up an AI agent on your own Mac that knows your world: your email, calendar, 
 
 **Overview, videos and setup:** https://share.nathanlabenz.com/agents
 
+> **Not released yet (as of 2026-12-29):** the phone Console (`console/`), the kit's own `tools/` (including the `kit` command) and `deps.json`. Steps in the docs that use them describe the planned version and won't work from this repo today. The docs and `skills/` here, and the separate [deep-context-toolkit](https://github.com/labenz/deep-context-toolkit), are available now.
+
 ## Two ways in
 
 Paste one prompt into Claude Code or Codex on your Mac.
